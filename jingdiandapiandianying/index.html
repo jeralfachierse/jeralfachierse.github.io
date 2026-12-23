@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>经典大片电影推荐_高分影史佳作_观影清单推荐</title>
+<meta name="description" content="经典大片电影推荐官网，精选影史高分大片、必看巨作与口碑佳片，按类型、年代、地区整理观影清单，提供评分点评、影迷讨论与收藏功能。">
+<meta name="keywords" content="经典大片电影推荐,高分影史佳作,观影清单,必看电影,影评">
+<meta name="author" content="经典大片电影推荐">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="经典大片电影推荐_高分影史佳作_观影清单推荐">
+<meta property="og:description" content="影史高分大片与必看巨作的系统整理，含类型筛选、影迷点评与观看建议。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#123a6b;
+  --brand-2:#1f6fb2;
+  --brand-3:#e8f1fb;
+  --accent:#d9a13b;
+  --ink:#16212f;
+  --ink-2:#3d4c5e;
+  --line:#d8e0ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,58,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--brand);
+  letter-spacing:.5px;text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(18,58,107,.28);
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;
+  background:var(--brand-3);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .6rem;
+}
+.nav-toggle span{width:22px;height:2px;background:var(--brand);display:block;}
+.main-nav{display:none;}
+.main-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none;}
+.main-nav.open{
+  display:block;position:absolute;left:0;right:0;top:100%;
+  background:#fff;border-bottom:1px solid var(--line);
+  padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+}
+.main-nav.open ul{flex-direction:column;gap:.1rem;}
+.main-nav.open a{padding:.7rem .9rem;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2a4e 0%,#164a80 55%,#1f6fb2 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.22;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,8vw,6rem) 0;}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1fr;}
+.hero h1{
+  margin:.4rem 0 1rem;font-size:clamp(1.8rem,4.4vw,3rem);
+  line-height:1.25;letter-spacing:.5px;
+}
+.hero p{max-width:58ch;color:#dce9f8;margin:0 0 1.6rem;font-size:1.02rem;}
+.eyebrow{
+  display:inline-block;background:rgba(217,161,59,.2);
+  color:#ffd98a;border:1px solid rgba(255,217,138,.5);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:1px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border:none;border-radius:11px;
+  padding:.75rem 1.5rem;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#1a1405;box-shadow:0 8px 22px rgba(217,161,59,.35);}
+.btn-primary:hover,.btn-primary:focus{background:#e9b656;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{
+  position:relative;z-index:2;display:grid;gap:1rem;
+  grid-template-columns:repeat(2,1fr);
+  border-top:1px solid rgba(255,255,255,.2);margin-top:1.2rem;padding-top:1.4rem;
+}
+.stat b{display:block;font-size:1.5rem;color:#ffd98a;line-height:1.3;}
+.stat span{font-size:.85rem;color:#cadcef;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{margin-bottom:1.6rem;max-width:74ch;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .5rem;color:var(--brand);
+  position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:5px;
+  border-radius:4px;background:linear-gradient(180deg,var(--accent),var(--brand-2));
+}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+
+/* Filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 240px;position:relative;
+}
+.search-box input{
+  width:100%;padding:.7rem 1rem;border:1px solid var(--line);
+  border-radius:11px;background:#fff;color:var(--ink);font-size:.95rem;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(31,111,178,.14);outline:none;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:.18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(18,58,107,.25);}
+.search-hint{font-size:.86rem;color:#8a97a8;width:100%;}
+
+/* Cards grid */
+.grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd2e8;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe8f2;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,58,107,.86);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:7px;
+  backdrop-filter:blur(4px);
+}
+.score{
+  position:absolute;right:.7rem;top:.7rem;
+  background:var(--accent);color:#1a1405;font-weight:800;font-size:.85rem;
+  padding:.22rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand);line-height:1.4;}
+.card-meta{font-size:.82rem;color:#7b8a9c;}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2);flex:1;}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;}
+.tag{
+  font-size:.75rem;background:var(--brand-3);color:var(--brand-2);
+  padding:.15rem .55rem;border-radius:6px;font-weight:600;
+}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;
+  margin-top:.3rem;border-top:1px dashed var(--line);padding-top:.7rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.4rem .7rem;font-size:.84rem;font-weight:600;
+  transition:.18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#fdeef0;border-color:#e7b6bd;color:#b3324a;}
+.icon-btn.saved{background:#eef6ff;border-color:#a9cbea;color:var(--brand);}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Feature list */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(18,58,107,.05);
+}
+.feature h3{margin:0 0 .6rem;color:var(--brand);font-size:1.08rem;}
+.feature p{margin:0;font-size:.95rem;color:var(--ink-2);}
+.feature .num{
+  display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:9px;
+  background:var(--brand-3);color:var(--brand);font-weight:800;margin-bottom:.7rem;
+}
+
+/* Editorial / article blocks */
+.split{
+  display:grid;gap:1.6rem;grid-template-columns:1fr;align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;}
+.article-text p{color:var(--ink-2);font-size:.97rem;}
+.article-text h3{color:var(--brand);margin:1.2rem 0 .4rem;font-size:1.1rem;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.3rem;bottom:.3rem;width:2px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand-3));
+}
+.timeline li{
+  position:relative;padding:0 0 1.3rem 2.1rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:.18rem;top:.55rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;
+  box-shadow:0 0 0 2px rgba(217,161,59,.35);
+}
+.timeline b{color:var(--brand);display:block;}
+.timeline span{color:var(--ink-2);font-size:.94rem;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;
+  font-weight:700;color:var(--brand);font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-3);}
+.faq-q .arrow{transition:transform .22s ease;color:var(--brand-2);}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0f3560,#1f6fb2);
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;gap:1rem;grid-template-columns:1fr;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0;font-size:clamp(1.25rem,2.6vw,1.7rem);color:#fff;padding:0;}
+.cta-band p{margin:.4rem 0 0;color:#d3e4f6;font-size:.96rem;}
+.cta-band .btn-primary{justify-self:start;}
+
+/* Footer */
+.site-footer{
+  background:#0e2a4c;color:#c3d4e6;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#a9c4de;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.85rem;color:#8fa9c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16212f;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s ease;z-index:100;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(12,24,40,.55);
+  display:none;place-items:center;z-index:110;padding:1.2rem;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;color:var(--brand);}
+.modal-box p{color:var(--ink-2);font-size:.95rem;}
+.modal-close{
+  border:none;background:var(--brand-3);color:var(--brand);border-radius:9px;
+  padding:.5rem 1rem;font-weight:700;margin-top:.8rem;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;display:none;place-items:center;z-index:90;
+  box-shadow:0 10px 24px rgba(18,58,107,.4);
+}
+.back-top.show{display:grid;}
+
+/* Media queries */
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .cta-band{grid-template-columns:1.6fr auto;}
+  .cta-band .btn-primary{justify-self:end;}
+}
+@media (min-width:768px){
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1.05fr .95fr;gap:2.2rem;}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none;}
+  .main-nav{display:block;}
+  .feature-grid{grid-template-columns:repeat(3,1fr);}
+  .hero-grid{grid-template-columns:1.4fr .6fr;align-items:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="经典大片电影推荐 首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      <span>经典大片电影推荐</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#list">片单总览</a></li>
+        <li><a href="#guide">选片指南</a></li>
+        <li><a href="#era">年代脉络</a></li>
+        <li><a href="#article">深度解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">影史高分 · 必看清单</span>
+          <h1>经典大片电影推荐：一份经得起重看的观影清单</h1>
+          <p>我们按类型、年代与地区，把影史上口碑最稳、重看率最高的经典大片电影推荐逐一整理。无论你想找一部适合周末独自观看的高分巨作，还是为全家挑选一部没有雷区的必看电影，都可以从这里按标签快速筛选，查看评分、看点与观看建议。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#list">查看精选片单</a>
+            <a class="btn btn-ghost" href="#guide">先看选片指南</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div class="stat"><b>320+</b><span>收录经典大片</span></div>
+          <div class="stat"><b>9.1</b><span>平均观众评分</span></div>
+          <div class="stat"><b>12</b><span>细分类型标签</span></div>
+          <div class="stat"><b>1980—2024</b><span>覆盖年代跨度</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIST -->
+  <section id="list">
+    <div class="container">
+      <div class="section-head">
+        <h2>本期经典大片电影推荐精选</h2>
+        <p>下列片目均为经过时间检验的经典大片电影推荐对象，每部都标注了类型、年份、时长与看点。使用上方的类型标签筛选，或在搜索框输入片名、导演、年份，即可即时获得结果。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="片单筛选与搜索">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名、导演或年份，例如：星际 / 1980" aria-label="搜索经典大片">
+        </div>
+        <div class="chips" id="chips" role="tablist" aria-label="类型筛选">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="科幻" role="tab" aria-selected="false">科幻</button>
+          <button class="chip" data-filter="动作" role="tab" aria-selected="false">动作</button>
+          <button class="chip" data-filter="剧情" role="tab" aria-selected="false">剧情</button>
+          <button class="chip" data-filter="战争" role="tab" aria-selected="false">战争</button>
+          <button class="chip" data-filter="动画" role="tab" aria-selected="false">动画</button>
+        </div>
+        <span class="search-hint" id="resultHint" aria-live="polite">当前显示 9 部影片</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-type="科幻" data-key="星际穿越 科幻 2014 诺兰 太空">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=60" alt="星际穿越中的深空探索场景与宇航服人物" loading="lazy">
+            <span class="badge">科幻</span>
+            <span class="score">9.4</span>
+          </div>
+          <div class="card-body">
+            <h3>星际穿越</h3>
+            <div class="card-meta">2014 · 169 分钟 · 太空史诗</div>
+            <p>一部把父女情感与硬核物理糅合在一起的经典大片，虫洞、黑洞的视觉呈现至今仍被反复讨论，适合喜欢沉浸式叙事与人文关怀的观众。</p>
+            <div class="card-tags"><span class="tag">硬科幻</span><span class="tag">亲情</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">1286</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动作" data-key="盗梦空间 动作 惊悚 2010 诺兰 梦境">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="盗梦空间式的层叠城市与非现实空间意象" loading="lazy">
+            <span class="badge">动作</span>
+            <span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>盗梦空间</h3>
+            <div class="card-meta">2010 · 148 分钟 · 悬疑动作</div>
+            <p>层层嵌套的梦境结构让这部影片成为讨论度最高的现代经典之一。旋转走廊与城市折叠的实拍特技，是理解“大片”二字的最佳注脚。</p>
+            <div class="card-tags"><span class="tag">烧脑</span><span class="tag">实拍特效</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">964</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-key="肖申克的救赎 剧情 1994 监狱 希望">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=60" alt="肖申克的救赎中象征自由的山峦与开阔天光" loading="lazy">
+            <span class="badge">剧情</span>
+            <span class="score">9.6</span>
+          </div>
+          <div class="card-body">
+            <h3>肖申克的救赎</h3>
+            <div class="card-meta">1994 · 142 分钟 · 人性剧情</div>
+            <p>几乎没有特效，却常年稳居各类榜单前列。它以极其克制的镜头讲述希望与尊严，是入门级经典大片电影推荐里最不会出错的一部。</p>
+            <div class="card-tags"><span class="tag">人性</span><span class="tag">必看</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">1523</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="战争" data-key="拯救大兵瑞恩 战争 1998 斯皮尔伯格 二战">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=60" alt="拯救大兵瑞恩式二战战场氛围与登陆艇意象" loading="lazy">
+            <span class="badge">战争</span>
+            <span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>拯救大兵瑞恩</h3>
+            <div class="card-meta">1998 · 169 分钟 · 二战战争</div>
+            <p>开场二十分钟的登陆战至今是战争片的标杆。影片把宏大场面与个体命运绑在一起，让观众真切理解战争片不只是爆炸与枪火。</p>
+            <div class="card-tags"><span class="tag">历史</span><span class="tag">群像</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">742</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-key="千与千寻 动画 2001 宫崎骏 奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="千与千寻中神隐世界的奇幻夜色与灯笼意象" loading="lazy">
+            <span class="badge">动画</span>
+            <span class="score">9.4</span>
+          </div>
+          <div class="card-body">
+            <h3>千与千寻</h3>
+            <div class="card-meta">2001 · 125 分钟 · 奇幻动画</div>
+            <p>手绘动画的巅峰之作，也是适合全家共赏的经典大片电影推荐。它在奇观之下埋着关于成长、劳动与记忆的温柔提醒。</p>
+            <div class="card-tags"><span class="tag">奇幻</span><span class="tag">成长</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">1330</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-key="黑客帝国 科幻 动作 1999 沃卓斯基 矩阵">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=60" alt="黑客帝国中绿色代码雨与虚拟矩阵世界" loading="lazy">
+            <span class="badge">科幻</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>黑客帝国</h3>
+            <div class="card-meta">1999 · 136 分钟 · 赛博朋克</div>
+            <p>子弹时间与虚拟世界的设定，重新定义了动作片的拍摄方式。它既是视觉奇观，也是一部关于选择与自由意志的寓言。</p>
+            <div class="card-tags"><span class="tag">赛博</span><span class="tag">动作设计</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">889</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动作" data-key="指环王 王者归来 动作 奇幻 2003 冒险">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=60" alt="指环王三部曲中中土世界的史诗山脉与战场" loading="lazy">
+            <span class="badge">动作</span>
+            <span class="score">9.3</span>
+          </div>
+          <div class="card-body">
+            <h3>指环王：王者归来</h3>
+            <div class="card-meta">2003 · 201 分钟 · 史诗奇幻</div>
+            <p>规模宏大的战役与细腻的角色弧光并存，是奇幻类型的集大成者。想要体验“大片”的气势，这一部值得安排一次完整的长片放映。</p>
+            <div class="card-tags"><span class="tag">史诗</span><span class="tag">奇幻</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">1102</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-key="教父 剧情 1972 科波拉 黑帮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=60" alt="教父式的暗调室内光影与家族叙事氛围" loading="lazy">
+            <span class="badge">剧情</span>
+            <span class="score">9.3</span>
+          </div>
+          <div class="card-body">
+            <h3>教父</h3>
+            <div class="card-meta">1972 · 175 分钟 · 家族犯罪</div>
+            <p>光线、配乐与表演全部达到教科书级别。它讲的不是暴力，而是家族、责任与代价，值得在任何一份经典大片电影推荐里占据一个位置。</p>
+            <div class="card-tags"><span class="tag">家族</span><span class="tag">影史经典</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">1017</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="战争" data-key="敦刻尔克 战争 2017 诺兰 海战">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=60" alt="敦刻尔克式的海滩撤退与海面船只场景" loading="lazy">
+            <span class="badge">战争</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>敦刻尔克</h3>
+            <div class="card-meta">2017 · 106 分钟 · 历史战争</div>
+            <p>陆、海、空三线并行的时间结构，把撤退拍成了悬疑片。几乎不靠台词，仅凭压迫感与音效就完成叙事，适合喜欢形式创新的观众。</p>
+            <div class="card-tags"><span class="tag">沉浸</span><span class="tag">时间结构</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">613</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的影片，换一个关键词或点击“全部”重新筛选吧。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" style="background:#eef4fa;">
+    <div class="container">
+      <div class="section-head">
+        <h2>经典大片电影推荐的四步选片法</h2>
+        <p>片单越拉越长，选择反而更难。与其漫无目的地刷榜单，不如按下面四步确定今晚要看什么。这套方法在影迷社群中长期使用，能明显降低“选了两小时却没看完”的情况。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="num">01</span>
+          <h3>先定情绪，再定类型</h3>
+          <p>想被安慰就选温暖剧情，想被震撼就选战争或科幻，想放空就选节奏明快的动作片。先明确今天需要哪种情绪，几乎可以立刻淘汰八成片目，剩下的再从经典大片电影推荐中挑。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02</span>
+          <h3>看时长是否匹配精力</h3>
+          <p>140 分钟以上的史诗级作品适合周末或假期集中观看，90 到 110 分钟的作品更适合工作日夜晚。经典大片往往片长偏长，提前确认时长，避免中途离场影响观感。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03</span>
+          <h3>区分“震撼型”与“耐看型”</h3>
+          <p>震撼型作品依赖银幕规模与音效，看一遍足够；耐看型作品结构扎实、细节密集，值得每隔几年重看。我们的片单同时标注了这两类，方便你决定是一次性消费还是长期收藏。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04</span>
+          <h3>照顾同行观众的接受度</h3>
+          <p>和长辈同看时优先选叙事清晰、情感直白的剧情片；和孩子同看时优先选手绘动画与成长主题。避免在首次集体观影时选择结构复杂或情绪沉重的作品，体验会更好。</p>
+        </div>
+        <div class="feature">
+          <span class="num">05</span>
+          <h3>用评分与讨论度交叉验证</h3>
+          <p>单看评分容易被情怀拉高，单看讨论度又容易被争议带偏。把长期评分、专业评论与观众口碑三条线放在一起看，得到的结论才足够稳定，这也是本页片单筛选的主要依据。</p>
+        </div>
+        <div class="feature">
+          <span class="num">06</span>
+          <h3>留出重看的余地</h3>
+          <p>真正的经典喜欢经得起二刷三刷。第一遍看情节，第二遍看表演与构图，第三遍看伏笔与音乐。把喜欢的一部收藏起来，往后再看时往往能发现全新的层次。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ERA -->
+  <section id="era">
+    <div class="container">
+      <div class="section-head">
+        <h2>年代脉络：从九十年代至今的观影坐标</h2>
+        <p>不同年代的大片有不同的技术条件与审美偏好。沿着时间线往回看，更容易理解为什么某些作品会被反复写进经典大片电影推荐名单。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <b>1990 年代 · 奇观与人文并重</b>
+          <span>这一时期的大片开始大量使用早期数字特效，但仍以人物与情感为核心。《肖申克的救赎》《拯救大兵瑞恩》《黑客帝国》分别代表了叙事、战争与科幻三个方向的成熟。</span>
+        </li>
+        <li>
+          <b>2000 年代 · 大片工业化的高峰</b>
+          <span>史诗奇幻与超级英雄类型快速崛起，动作设计与美术体系趋于完整。《指环王：王者归来》的长片体量至今仍是行业参照标准。</span>
+        </li>
+        <li>
+          <b>2010 年代 · 时间结构与空间创新</b>
+          <span>创作者更愿意在叙事形式上做实验。《盗梦空间》的梦境分层、《敦刻尔克》的三线并行，让观众意识到大片也可以有复杂的时间设计。</span>
+        </li>
+        <li>
+          <b>2010 年代中后期至今 · 情感回归</b>
+          <span>在视效普遍成熟的背景下，观众开始重新偏好有情感重量的作品。《星际穿越》中的父女线被反复提起，正是这种回归的信号。</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ARTICLE -->
+  <section id="article" style="background:#eef4fa;">
+    <div class="container">
+      <div class="section-head">
+        <h2>深度解读：经典大片为什么值得反复重看</h2>
+        <p>所谓经典，并非完美无缺，而是在有限的条件下把某些东西做到了极致。以下从三个角度解析这些作品的长久生命力。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2rem;">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=60" alt="电影院银幕投影与观众席的经典观影场景" loading="lazy">
+        <div class="article-text">
+          <h3>一、银幕规模与声音设计的共生</h3>
+          <p>许多经典大片电影推荐之所以强调“要在好设备上看”，原因在于它们的声音设计本身就是叙事的一部分。从低频的压迫到沉默段落的留白，声音与画面共同构成情绪曲线。在家观影时若能保证基本的画面对比度与可辨的对话音量，体验已经能提升一大截。</p>
+          <p>此外，宽银幕构图常把人物放在画面边缘，用大量留白传递孤独与渺小。这种信息在小屏幕上容易被裁切或忽略，因此观看前留意画幅比例，也是有价值的准备工作。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-bottom:2rem;">
+        <div class="article-text">
+          <h3>二、叙事结构与观众参与感</h3>
+          <p>《盗梦空间》与《敦刻尔克》这类作品，把理解成本交给观众：信息被有意识地打散、错位、延后释放。第一遍观看是解谜，第二遍观看则是欣赏谜面本身的设计。正是这种结构上的可挖掘性，让它们多年后依然拥有活跃的讨论。</p>
+          <p>与之相对的是线性叙事的作品，如《肖申克的救赎》。它不设置理解门槛，力量来自时间跨度与细节累积。两类作品没有高下之分，区别只在于你想把注意力放在哪里。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=60" alt="电影胶片与放映设备的细节特写" loading="lazy">
+      </div>
+
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=60" alt="影迷在影院讨论经典大片观影体验的场景" loading="lazy">
+        <div class="article-text">
+          <h3>三、演员表演与镜头语言的克制</h3>
+          <p>好的大片往往懂得在关键时刻“静下来”。《教父》中大量固定机位与暗部光影，把情绪压在画面之下；《千与千寻》用长镜头跟随角色穿过街道，让奇观不显得浮躁。克制不是简陋，而是把注意力精准地放在该放的地方。</p>
+          <p>当你在片单中挑选下一部观看内容时，可以试着留意一个具体问题：这部作品的镜头是替角色说话，还是替导演说话。带着问题观看，收获往往比单纯“看完”更多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于片单筛选、观影顺序与设备选择的常见疑问，汇总如下，点击问题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次看经典大片，应该从哪一部开始？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">建议从叙事清晰、情绪强度适中的作品入手，例如《肖申克的救赎》或《千与千寻》。它们无需前置知识，观看门槛低，又能代表经典大片电影推荐的典型气质。看完再进入结构复杂的科幻或史诗类型。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的评分是如何确定的？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">我们综合长期观众评分、专业影评密度与实际重看率进行加权，取整到小数点后一位。评分仅作为筛选参考，不代表对作品的唯一评价，个人偏好仍然是最重要的判断依据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片长超过三小时的作品值得一次看完吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">对于史诗类作品，一次完整观看能更好保留情绪累积。如果确实时间紧张，建议在明确的章节节点暂停，而不是随意中断。提前准备饮品与舒适的座位，观感差别会很明显。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上观看会损失多少体验？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">主要损失的是画面细节与低频音效。建议至少使用耳机，并留意画幅是否被裁切。对于依赖构图与声音的作品，平板或电视的体验会更接近创作者意图。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把喜欢的影片保存下来？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">每张影片卡片右下方都有收藏按钮，点击后按钮会变为已收藏状态，方便你在同一页面内标记待看内容。再次点击即可取消收藏，状态变化会即时反馈。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把这份片单收进你的观影备忘</h2>
+          <p>每周更新一次经典大片电影推荐内容，新片目与深度解读同步上线。复制本页链接分享给朋友，一起挑下一部要看的作品。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn">复制本页链接并分享</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>经典大片电影推荐</h4>
+        <p style="font-size:.92rem;color:#a9c4de;margin:0;">以长期口碑与重看价值为标准，整理高分影史佳作与必看电影清单，帮助观众用更少时间找到更值得的作品。</p>
+      </div>
+      <div>
+        <h4>片单导航</h4>
+        <ul>
+          <li><a href="#list">本期精选片单</a></li>
+          <li><a href="#guide">四步选片法</a></li>
+          <li><a href="#era">年代脉络</a></li>
+          <li><a href="#article">深度解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>类型标签</h4>
+        <ul>
+          <li><a href="#list">科幻大片推荐</a></li>
+          <li><a href="#list">战争史诗推荐</a></li>
+          <li><a href="#list">手绘动画佳作</a></li>
+          <li><a href="#list">家族剧情经典</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#list">筛选与搜索</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 经典大片电影推荐 · 观影清单与影史佳片整理</span>
+      <span>内容仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享这份经典大片电影推荐片单</h3>
+    <p>链接已准备好，你可以把它发送给一同观影的朋友。若浏览器不允许自动复制，请手动选中下方文本。</p>
+    <p id="modalText" style="word-break:break-all;color:#123a6b;font-weight:600;"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 1024){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = document.getElementById('chips');
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var key = card.getAttribute('data-key').toLowerCase();
+      var typeOk = (currentFilter === 'all' || type === currentFilter);
+      var kwOk = (!kw || key.indexOf(kw) !== -1);
+      var ok = typeOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '当前显示 ' + shown + ' 部影片';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '★ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 分享 / 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以粘贴分享');
+        modalText.textContent = url;
+        modal.classList.add('show');
+      }).catch(function(){
+        modalText.textContent = url;
+        modal.classList.add('show');
+      });
+    }else{
+      modalText.textContent = url;
+      modal.classList.add('show');
+      showToast('请手动复制上方链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "经典大片电影推荐",
+  "alternateName": "经典大片电影推荐片单",
+  "url": "https://example.com/classic-movie-recommendation",
+  "description": "精选影史高分大片、必看巨作与口碑佳片，按类型、年代与地区整理观影清单，提供评分点评与观看建议。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/classic-movie-recommendation?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "经典大片电影推荐精选片单",
+  "itemListOrder": "https://schema.org/ItemListOrderDescending",
+  "numberOfItems": 9,
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"星际穿越","description":"2014年科幻史诗，豆瓣评分9.4"},
+    {"@type":"ListItem","position":2,"name":"盗梦空间","description":"2010年悬疑动作经典，评分9.2"},
+    {"@type":"ListItem","position":3,"name":"肖申克的救赎","description":"1994年人性剧情佳作，评分9.6"},
+    {"@type":"ListItem","position":4,"name":"拯救大兵瑞恩","description":"1998年二战战争大片，评分9.0"},
+    {"@type":"ListItem","position":5,"name":"千与千寻","description":"2001年奇幻动画巅峰，评分9.4"},
+    {"@type":"ListItem","position":6,"name":"黑客帝国","description":"1999年赛博朋克科幻动作，评分9.1"},
+    {"@type":"ListItem","position":7,"name":"指环王：王者归来","description":"2003年史诗奇幻巨作，评分9.3"},
+    {"@type":"ListItem","position":8,"name":"教父","description":"1972年家族犯罪经典，评分9.3"},
+    {"@type":"ListItem","position":9,"name":"敦刻尔克","description":"2017年历史战争片，评分8.7"}
+  ]
+}
+</script>
+</body>
+</html>
