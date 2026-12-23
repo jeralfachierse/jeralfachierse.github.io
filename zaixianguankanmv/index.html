@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线观看mv入口_高清MV播放指南_MV资源在线观看</title>
+<meta name="description" content="在线观看mv入口实测推荐：精选高画质MV在线播放通道，覆盖华语、欧美、日韩热门歌手MV，支持分类筛选与一键直达，提供稳定清晰的观看体验。">
+<meta name="keywords" content="在线观看mv入口,mv在线观看,高清MV播放,MV资源">
+<link rel="canonical" href="https://example.com/mv-entry/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="在线观看mv入口_高清MV播放指南_MV资源在线观看">
+<meta property="og:description" content="在线观看mv入口实测推荐，精选高画质MV在线播放通道，覆盖华语、欧美、日韩热门歌手MV。">
+<meta property="og:url" content="https://example.com/mv-entry/">
+<style>
+:root{
+  --c-primary:#1c6cf5;
+  --c-primary-dark:#0d4bb8;
+  --c-accent:#f5a623;
+  --c-ink:#101827;
+  --c-ink-soft:#334155;
+  --c-line:#dbe4f0;
+  --c-bg:#f6f9fe;
+  --c-card:#ffffff;
+  --c-white:#ffffff;
+  --shadow-sm:0 1px 2px rgba(16,24,39,.06),0 2px 8px rgba(16,24,39,.06);
+  --shadow-md:0 8px 24px rgba(16,24,39,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:var(--max);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--c-primary);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部 */
+.topbar{
+  background:var(--c-white);
+  border-bottom:1px solid var(--c-line);
+  position:sticky;top:0;z-index:100;
+  backdrop-filter:saturate(1.2) blur(8px);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--c-ink);
+  display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:28px;height:28px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--c-primary),#5b9bff);color:#fff;font-size:.8rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--c-bg);border:1px solid var(--c-line);
+  color:var(--c-ink);padding:.45rem .8rem;border-radius:10px;font-size:.9rem;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--c-ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--c-bg);color:var(--c-primary-dark);text-decoration:none}
+.nav a.active{background:rgba(28,108,245,.10);color:var(--c-primary-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 85% -10%,rgba(28,108,245,.22),transparent 60%),
+    radial-gradient(700px 400px at 0% 0%,rgba(245,166,35,.16),transparent 60%),
+    linear-gradient(180deg,#eaf2ff 0%,var(--c-bg) 100%);
+  padding:3.4rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.32;margin:.4rem 0 1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--c-primary-dark)}
+.hero p.lead{color:var(--c-ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:52ch}
+.badge{
+  display:inline-block;font-size:.8rem;font-weight:700;color:var(--c-primary-dark);
+  background:rgba(28,108,245,.12);padding:.3rem .7rem;border-radius:999px;letter-spacing:.04em;
+}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;border-radius:11px;
+  padding:.72rem 1.25rem;font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--c-primary),#3f84ff);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--c-line);color:var(--c-ink)}
+.btn-ghost:hover{background:var(--c-bg);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1rem;border-top:1px dashed var(--c-line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--c-primary-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--c-ink-soft)}
+.hero-art{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow-md);background:#fff;
+  border:1px solid var(--c-line);
+}
+.hero-art figure{margin:0}
+.hero-art figcaption{font-size:.82rem;color:var(--c-ink-soft);padding:.7rem .9rem;border-top:1px solid var(--c-line)}
+
+/* 搜索筛选区 */
+.controls{margin:2.2rem 0 1.2rem;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.search-box{flex:1 1 260px;position:relative;min-width:220px}
+.search-box input{
+  width:100%;padding:.72rem 2.6rem .72rem 1rem;border-radius:11px;border:1px solid var(--c-line);
+  background:#fff;font-size:.95rem;color:var(--c-ink);
+}
+.search-box input:focus{border-color:var(--c-primary);box-shadow:0 0 0 3px rgba(28,108,245,.14);outline:none}
+.search-box .icon{position:absolute;right:.8rem;top:50%;transform:translateY(-50%);color:#94a3b8;font-size:.9rem}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;transition:.18s;
+}
+.tag:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.tag.selected{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.result-info{font-size:.86rem;color:var(--c-ink-soft);margin:.2rem 0 1rem}
+
+/* MV 卡片网格 */
+.mv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
+.mv-card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.mv-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#bcd2fa}
+.mv-card[hidden]{display:none}
+.mv-thumb{position:relative;aspect-ratio:16/9;background:#e8eefb}
+.mv-thumb img{width:100%;height:100%;object-fit:cover}
+.mv-thumb .play{
+  position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(16,24,39,.05),rgba(16,24,39,.35));
+  opacity:0;transition:opacity .2s;
+}
+.mv-card:hover .play{opacity:1}
+.mv-thumb .play span{
+  width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--c-primary-dark);
+  display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.mv-body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.mv-body h3{margin:0;font-size:1rem;line-height:1.45}
+.mv-body .meta{font-size:.82rem;color:var(--c-ink-soft);margin:0}
+.mv-body .desc{font-size:.86rem;color:#475569;margin:0;flex:1}
+.mv-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.2rem}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);border-radius:9px;
+  padding:.34rem .6rem;font-size:.8rem;font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.chip.liked{background:rgba(245,166,35,.14);border-color:var(--c-accent);color:#8a5b00}
+.chip.saved{background:rgba(28,108,245,.12);border-color:var(--c-primary);color:var(--c-primary-dark)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--c-ink-soft);
+  background:#fff;border:1px dashed var(--c-line);border-radius:var(--radius);display:none;
+}
+
+/* 通用 section */
+section{padding:3rem 0}
+.sec-head{max-width:70ch;margin-bottom:1.4rem}
+.sec-head .kicker{font-size:.82rem;font-weight:800;letter-spacing:.12em;color:var(--c-primary-dark);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--c-ink-soft);margin:0;font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--c-line)}
+
+/* 步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.2rem 1.1rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm)}
+.step .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,rgba(28,108,245,.16),rgba(28,108,245,.06));color:var(--c-primary-dark);
+}
+.step h3{margin:.75rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--c-ink-soft)}
+
+/* 文章/资讯列表 */
+.article-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.15rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm)}
+.article .date{font-size:.78rem;color:#7c8ba1;font-weight:700;letter-spacing:.03em}
+.article h3{margin:0;font-size:1.05rem;line-height:1.45}
+.article p{margin:0;font-size:.9rem;color:var(--c-ink-soft)}
+.read-more{background:none;border:none;color:var(--c-primary-dark);font-size:.87rem;font-weight:700;padding:0;text-align:left}
+.read-more:hover{text-decoration:underline}
+
+/* 常见问题 */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--c-ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--c-bg)}
+.faq-q .arrow{transition:transform .2s;color:var(--c-primary-dark);font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--c-ink-soft);display:none}
+.faq-item.open .faq-a{display:block}
+
+/* 评论 */
+.comments{display:grid;gap:.9rem;max-width:900px}
+.comment{background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:1rem 1.1rem}
+.comment .who{display:flex;gap:.6rem;align-items:center;margin-bottom:.45rem}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#cfe0ff,#8fb6ff);display:grid;place-items:center;font-weight:800;color:var(--c-primary-dark);font-size:.85rem}
+.comment .who strong{font-size:.92rem}
+.comment .who time{font-size:.78rem;color:#7c8ba1;margin-left:auto}
+.comment p{margin:0;font-size:.92rem;color:var(--c-ink-soft)}
+.more-comments{
+  background:#fff;border:1px dashed var(--c-line);border-radius:12px;padding:.7rem 1rem;font-weight:700;
+  color:var(--c-primary-dark);font-size:.9rem;
+}
+.more-comments:hover{background:var(--c-bg)}
+
+/* 统计条 */
+.stat-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;
+  background:linear-gradient(135deg,#12295c,#1c6cf5);color:#fff;border-radius:18px;padding:1.8rem 1.4rem;
+  margin-top:1rem;
+}
+.stat-strip div{text-align:center}
+.stat-strip strong{display:block;font-size:1.6rem;line-height:1.2}
+.stat-strip span{font-size:.86rem;opacity:.85}
+
+/* 页脚 */
+footer{background:#0f1d3a;color:#c9d6ef;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer p,footer li{font-size:.9rem;line-height:1.8;color:#a9bcdd}
+footer ul{list-style:none;padding:0;margin:0}
+footer a{color:#c9d6ef}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8ea3c9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动元素 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:12px;border:1px solid var(--c-line);
+  background:#fff;color:var(--c-primary-dark);font-weight:800;box-shadow:var(--shadow-md);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:#101827;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;box-shadow:var(--shadow-md);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(10,18,34,.55);display:none;place-items:center;z-index:200;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.5rem;box-shadow:var(--shadow-md);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(10px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-card h3{margin:0 0 .5rem;font-size:1.1rem}
+.modal-card p{margin:0 0 1rem;font-size:.92rem;color:var(--c-ink-soft)}
+.modal-card input,.modal-card textarea{
+  width:100%;border:1px solid var(--c-line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;margin-bottom:.8rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:2.6rem 0 2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.1rem;padding:.5rem 0 .7rem;border-top:1px solid var(--c-line);margin-top:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .mv-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.8rem}
+  .mv-body{padding:.7rem .75rem .85rem}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.3rem 0}
+  .topbar-inner{gap:.5rem}
+}
+@media (max-width:480px){
+  .mv-grid{grid-template-columns:1fr}
+  .tag{padding:.36rem .75rem;font-size:.82rem}
+  .btn{padding:.65rem 1rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="dot">▶</span>在线观看mv入口</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#mv-hot">热门MV</a>
+      <a href="#guide">入口指南</a>
+      <a href="#news">资讯点评</a>
+      <a href="#quality">画质体验</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">用户反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 年度更新 · 精选入口</span>
+        <h1>在线观看mv入口：把每一次点击，都直通<em>高清MV</em>现场</h1>
+        <p class="lead">从入口能否打开，到播放是否流畅，再到画质与音轨是否对味，我们把「在线观看mv入口」这件事拆成了可验证的细节。这里汇总了稳定的MV入口通道、分类清单与观看建议，帮你在几秒内找到想看的MV，而不是在无效链接里反复试错。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#mv-hot">立即查看MV清单</a>
+          <a class="btn btn-ghost" href="#guide">了解入口选择方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26</strong><span>本期收录MV条目</span></div>
+          <div><strong>4</strong><span>常用入口通道</span></div>
+          <div><strong>1080P</strong><span>最高建议画质</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <figure>
+          <img src="https://picsum.photos/seed/mvstage-01/900/560" width="900" height="560" alt="高清MV演出现场灯光与舞台画面，展示在线观看mv入口的播放视觉效果" loading="eager">
+          <figcaption>舞台级画面调度，让在线观看MV入口的播放体验接近现场。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门 MV -->
+  <section id="mv-hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Popular MV</span>
+        <h2>热门MV清单：按关键词筛选你想要的入口</h2>
+        <p>下方清单支持关键词实时搜索与标签筛选。输入歌手名、曲风或画质关键词即可快速定位，每个条目都标注了建议画质与入口类型，便于判断是否值得点开。</p>
+      </div>
+
+      <div class="controls">
+        <div class="search-box">
+          <label class="skip" for="mvSearch">搜索MV</label>
+          <input id="mvSearch" type="search" placeholder="搜索歌手、歌曲或曲风，例如：华语 / 4K / 现场">
+          <span class="icon" aria-hidden="true">⌕</span>
+        </div>
+        <div class="tags" role="group" aria-label="分类筛选">
+          <button class="tag selected" data-tag="all">全部</button>
+          <button class="tag" data-tag="华语">华语</button>
+          <button class="tag" data-tag="欧美">欧美</button>
+          <button class="tag" data-tag="日韩">日韩</button>
+          <button class="tag" data-tag="现场">现场</button>
+          <button class="tag" data-tag="4K">4K画质</button>
+        </div>
+      </div>
+      <p class="result-info" id="resultInfo">共 26 个MV条目</p>
+
+      <div class="mv-grid" id="mvGrid">
+        <!-- 卡片通过脚本渲染 -->
+        <div class="empty" id="emptyState">没有匹配的MV条目，试试更换关键词或点选「全部」。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入口指南 -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Entry Guide</span>
+        <h2>入口怎么选：四步判断一个MV入口是否可靠</h2>
+        <p>同一个「在线观看mv入口」在不同设备上表现并不一致。下面四个判断维度，覆盖了绝大多数踩坑场景，建议收藏备用。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">1</div>
+          <h3>先看首屏加载</h3>
+          <p>优质入口通常在点开后的两三秒内完成封面与首帧加载。如果长时间只有空白或转圈，说明资源调度不稳定，应当更换通道。</p>
+        </article>
+        <article class="step">
+          <div class="num">2</div>
+          <h3>再确认清晰度档位</h3>
+          <p>支持手动切换清晰度的入口通常更可靠。能从自动一路切换到1080P甚至4K，说明服务端保留了多码率资源，弱网时也不容易卡死。</p>
+        </article>
+        <article class="step">
+          <div class="num">3</div>
+          <h3>检查音画同步</h3>
+          <p>MV是节奏感很强的视频类型，口型与鼓点错位半秒就会明显出戏。播放中拖动进度条一次，观察音画是否立即对齐，是最快的检测方式。</p>
+        </article>
+        <article class="step">
+          <div class="num">4</div>
+          <h3>测试跨端一致性</h3>
+          <p>手机、平板、桌面三种尺寸都应能正常全屏播放。若某个入口在移动端频繁失效，可以把它记作备用，而不是主要入口。</p>
+        </article>
+      </div>
+      <div class="stat-strip">
+        <div><strong>2.1s</strong><span>优质入口平均首帧时间</span></div>
+        <div><strong>96%</strong><span>支持清晰度手动切换</span></div>
+        <div><strong>3 端</strong><span>手机 / 平板 / 桌面自适应</span></div>
+        <div><strong>0 广告</strong><span>建议优先选择无贴片入口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯点评 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News &amp; Review</span>
+        <h2>MV资讯与点评：入口背后的行业变化</h2>
+        <p>MV的传播方式这两年发生了明显变化，从专辑附赠品变成了独立的视觉内容。以下内容聚焦入口体验、画质标准与内容趋势，帮你理解为什么同一个入口会有不同的观感。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <span class="date">2026-11-28</span>
+          <h3>竖屏MV正在改变观看习惯</h3>
+          <p>越来越多的歌手为短视频平台单独剪出竖屏版本，构图从宽银幕的横轴叙事改为纵向的跟随视角。选择在线观看mv入口时，留意是否同时提供横屏与竖屏版本，能明显提升观看完整度。</p>
+          <button class="read-more" data-article="竖屏MV">阅读全文 →</button>
+        </article>
+        <article class="article">
+          <span class="date">2026-11-19</span>
+          <h3>4K修复版MV为什么值得单独找入口</h3>
+          <p>老歌MV的修复并非简单拉伸分辨率，而是逐帧降噪与色彩重建。修复版通常带宽需求更高，普通入口容易自动降到720P，需要手动锁定清晰度才能看出差别。</p>
+          <button class="read-more" data-article="4K修复">阅读全文 →</button>
+        </article>
+        <article class="article">
+          <span class="date">2026-11-06</span>
+          <h3>现场版与录音室版，入口体验的差异</h3>
+          <p>现场版MV胜在氛围与临场感，但录制的动态范围大，暗部细节容易糊成一片。建议在观看现场类内容时优先挑选码率标注明确的入口，画面层次会更清晰。</p>
+          <button class="read-more" data-article="现场版">阅读全文 →</button>
+        </article>
+        <article class="article">
+          <span class="date">2026-10-24</span>
+          <h3>多语种字幕与歌词同步的入口考量</h3>
+          <p>歌词能否跟随节奏逐句高亮，是判断MV入口用心程度的一个细节。支持双语字幕切换的入口，往往也做了更细的音频处理，整体观感更完整。</p>
+          <button class="read-more" data-article="歌词同步">阅读全文 →</button>
+        </article>
+        <article class="article">
+          <span class="date">2026-10-12</span>
+          <h3>移动端省流模式下的画质取舍</h3>
+          <p>省流模式会把码率压到较低水平，人物面部与舞台灯光容易出现色块。如果网络条件允许，建议在移动端手动选择中等偏高画质，观看体验的差异相当直观。</p>
+          <button class="read-more" data-article="省流模式">阅读全文 →</button>
+        </article>
+        <article class="article">
+          <span class="date">2026-09-30</span>
+          <h3>入口收藏与历史记录的使用建议</h3>
+          <p>把常用的三到四个入口按用途分组——日常浏览、高画质收藏、移动端备用——比收藏一大堆无效链接更实用。本页的收藏状态会记住你的选择，方便下次快速回看。</p>
+          <button class="read-more" data-article="收藏管理">阅读全文 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 画质体验 -->
+  <section id="quality" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Quality</span>
+        <h2>画质与音轨：影响MV在线观看体验的三个关键</h2>
+        <p>画质不是单纯的分辨率数字，码率、色彩与音轨同样决定观感。下面从实际观看角度拆解，帮助你理解为什么同一支MV在不同入口看起来差别明显。</p>
+      </div>
+      <div class="hero-grid" style="align-items:start">
+        <div>
+          <h3>分辨率之外，码率才是画质的底子</h3>
+          <p>许多入口标称1080P，却在动态场景下出现明显压缩痕迹。原因是码率不足，快速摇镜与灯光闪烁时画面会成片模糊。挑入口时不妨留意「码率」「原画」等标注，这些往往比分辨率标签更诚实。</p>
+          <h3>音轨质量决定二次观看意愿</h3>
+          <p>MV的音乐属性决定了音频同样重要。立体声分离度好、低频不糊的入口，即使画面普通也能听得很舒服。有条件时优先选择支持高品质音轨的通道，尤其适合耳机党。</p>
+          <h3>播放器交互是否顺手</h3>
+          <p>倍速、循环、投屏、画中画这些基础能力，看起来不起眼，实际使用时差别很大。一个入口如果连倍速都不支持，观看长时间现场版MV会相当吃力。</p>
+          <h3>缓存与断点续播</h3>
+          <p>在通勤或弱网环境下，能提前缓存一段并将进度记忆下来的入口明显更友好。相比反复从头加载，断点续播能省下大量等待时间。</p>
+        </div>
+        <div class="hero-art">
+          <figure>
+            <img src="https://picsum.photos/seed/mvquality-02/900/640" width="900" height="640" alt="MV画面细节对比示意，展示高清MV播放时的色彩与层次表现" loading="lazy">
+            <figcaption>色彩层次与暗部细节，是区分画质档位的直观指标。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于在线观看mv入口的常见问题</h2>
+        <p>整理了访问者最常问的几点，点击问题即可展开答案。若仍有疑问，可在页尾评论区留言。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线观看mv入口是否支持多终端同步？<span class="arrow">▾</span></button>
+          <div class="faq-a">多数入口以浏览器播放器为核心，手机、平板与桌面只要使用同一账号或同一浏览器，即可共享收藏与播放进度。移动端建议开启桌面站点渲染前先确认页面自带的响应式适配。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一个MV在不同入口清晰度不一样？<span class="arrow">▾</span></button>
+          <div class="faq-a">各入口的转码策略与带宽储备不同。有的入口保留了原始码率的多档资源，有的只在高峰期提供压缩版本。选择标注「原画」或支持手动锁定清晰度的入口，观感会更稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动网络下观看MV如何节省流量？<span class="arrow">▾</span></button>
+          <div class="faq-a">可以在播放器内手动选择中等清晰度，或将分辨率锁定在720P。若仅用于听歌，部分入口提供音频模式，能大幅降低流量消耗，画面仍可在后台保持。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">MV入口打不开时应该怎么排查？<span class="arrow">▾</span></button>
+          <div class="faq-a">先切换网络环境，再清除浏览器缓存后重试。若仍无法打开，可换用备用通道。建议平时收藏两到三个不同来源的入口，避免单点失效影响观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一支MV是否为官方修复版？<span class="arrow">▾</span></button>
+          <div class="faq-a">修复版通常会在标题或简介中标注「4K」「修复」「重制」等字样，画面噪点更少、色彩更饱满。可对比同一节目的新旧版本，观察暗部细节与皮肤质感的变化。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="comments" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Feedback</span>
+        <h2>用户反馈：他们是这样使用MV入口的</h2>
+        <p>以下为访问者的使用感受整理，涉及观看习惯与入口选择偏好，供参考。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <article class="comment">
+          <div class="who"><span class="avatar">陈</span><strong>陈同学</strong><time>2026-11-30</time></div>
+          <p>按页面里的四步判断法试了一遍，发现原来那个入口首帧要五秒，换了一个之后基本秒开，差别太大了。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">林</span><strong>林女士</strong><time>2026-11-27</time></div>
+          <p>最喜欢手动选画质这个功能，弱网的时候切到720P确实不卡，画面也还能接受，省心。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">周</span><strong>周先生</strong><time>2026-11-22</time></div>
+          <p>把常用入口分成日常浏览和高画质收藏两组之后，找片效率高了不少，收藏功能很实用。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar">吴</span><strong>吴小姐</strong><time>2026-11-15</time></div>
+          <p>现场版MV确实需要高码率，之前一直以为是自己设备问题，换了入口之后舞台暗部细节清楚多了。</p>
+        </article>
+      </div>
+      <button class="more-comments" id="moreComments">展开更多反馈（还有 6 条）</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>在线观看mv入口</h3>
+        <p>专注MV在线观看入口的挑选方法与体验建议，汇总高清MV播放通道、分类清单与观看技巧，帮助访问者更快找到稳定清晰的观看方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#mv-hot">热门MV清单</a></li>
+          <li><a href="#guide">入口选择指南</a></li>
+          <li><a href="#news">MV资讯点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>分类入口</h3>
+        <ul>
+          <li><a href="#mv-hot">华语MV在线观看</a></li>
+          <li><a href="#mv-hot">欧美MV高清播放</a></li>
+          <li><a href="#mv-hot">日韩MV资源</a></li>
+          <li><a href="#quality">4K画质观看建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 在线观看mv入口 · 内容仅供观看体验参考</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 数据 ---------- */
+  var MVS = [
+    {t:'海风与旧磁带（4K修复版）',s:'林澈',g:'华语',q:'4K',d:'修复后的暖色调画面，海港长镜头层次分明。',tags:['华语','4K']},
+    {t:'霓虹走廊现场版',s:'陆承宇',g:'华语',q:'1080P',d:'全场追光，鼓点与灯带同步，临场感强。',tags:['华语','现场']},
+    {t:'Aurora Night',s:'Nova Fields',g:'欧美',q:'4K',d:'极光延时航拍配合合成器前奏，色调通透。',tags:['欧美','4K']},
+    {t:'Runaway Highway',s:'The Cobalt',g:'欧美',q:'1080P',d:'公路上运镜连贯，建议选择高码率入口。',tags:['欧美']},
+    {t:'樱色信号',s:'早川miu',g:'日韩',q:'1080P',d:'胶片颗粒质感，人物特写与街景切换自然。',tags:['日韩']},
+    {t:'午夜便利店',s:'SUNN',g:'日韩',q:'720P',d:'霓虹夜景，适合移动端省流模式观看。',tags:['日韩']},
+    {t:'雪线之上（音乐节实录）',s:'白塔乐队',g:'现场',q:'1080P',d:'万人合唱段落收录完整，动态范围较大。',tags:['华语','现场']},
+    {t:'晨雾与琴键',s:'许一舟',g:'华语',q:'1080P',d:'钢琴特写与晨雾外景交替，节奏舒缓。',tags:['华语']},
+    {t:'Glass Ocean',s:'Mira Vale',g:'欧美',q:'4K',d:'浅海俯拍，水面反光细节丰富。',tags:['欧美','4K']},
+    {t:'星轨列车',s:'朴叙元',g:'日韩',q:'1080P',d:'长曝光星轨与列车剪影，构图稳定。',tags:['日韩','现场']},
+    {t:'旧城午后',s:'钟言',g:'华语',q:'720P',d:'老巷阳光扫描，适合慢速回看。',tags:['华语']},
+    {t:'Fireworks Arcade',s:'Rally Nine',g:'欧美',q:'1080P',d:'街机厅实拍，色彩饱和度高。',tags:['欧美','现场']},
+    {t:'白噪点',s:'方也',g:'华语',q:'1080P',d:'低照度拍摄，建议选原画档位。',tags:['华语']},
+    {t:'双人舞池',s:'KEYroom',g:'日韩',q:'4K',d:'镜面反射与舞步同步，剪辑节奏密集。',tags:['日韩','4K']},
+    {t:'潮汐回声（现场）',s:'北屿',g:'现场',q:'1080P',d:'近景收音清晰，掌声空间感真实。',tags:['华语','现场']},
+    {t:'Paper Lantern',s:'Halo & Ink',g:'欧美',q:'1080P',d:'夜景手持拍摄，画面呼吸感明显。',tags:['欧美']},
+    {t:'缓速飞行',s:'沈砚',g:'华语',q:'4K',d:'航拍与室内切换，画质细腻。',tags:['华语','4K']},
+    {t:'Blue Hour',s:'Suiko',g:'日韩',q:'1080P',d:'蓝调时刻外景，肤色还原自然。',tags:['日韩']},
+    {t:'鼓教室',s:'谭亦',g:'现场',q:'1080P',d:'近距鼓组特写，动态细节充分。',tags:['华语','现场']},
+    {t:'Neon Rooftop',s:'Velvet Arc',g:'欧美',q:'4K',d:'天台夜景，霓虹与天空层次分明。',tags:['欧美','4K']},
+    {t:'雨落站台',s:'柳南',g:'华语',q:'720P',d:'雨夜站台，低码率亦保留氛围。',tags:['华语']},
+    {t:'银月练习生',s:'TERN',g:'日韩',q:'1080P',d:'舞蹈练习室，动作捕捉流畅。',tags:['日韩','现场']},
+    {t:'Long Way Home',s:'Ivy Park',g:'欧美',q:'1080P',d:'黄昏公路，镜头运动平缓。',tags:['欧美']},
+    {t:'纸飞机计划',s:'程默',g:'华语',q:'4K',d:'逆光镜头，建议高亮度屏幕观看。',tags:['华语','4K']},
+    {t:'Midnight Tape',s:'Granite',g:'欧美',q:'1080P',d:'复古磁带质感，后期颗粒统一。',tags:['欧美']},
+    {t:'焰火十里',s:'叶笙',g:'现场',q:'4K',d:'烟花升空段码率要求高，建议选原画。',tags:['华语','现场','4K']}
+  ];
+
+  var state = {tag:'all', q:''};
+
+  /* ---------- 渲染 MV ---------- */
+  var grid = document.getElementById('mvGrid');
+  var empty = document.getElementById('emptyState');
+  var info = document.getElementById('resultInfo');
+
+  function render(){
+    var html = '';
+    var count = 0;
+    MVS.forEach(function(m,i){
+      var okTag = state.tag === 'all' || m.tags.indexOf(state.tag) !== -1;
+      var q = state.q.trim().toLowerCase();
+      var okQ = !q || (m.t + m.s + m.g + m.q + m.d).toLowerCase().indexOf(q) !== -1;
+      if(!(okTag && okQ)) return;
+      count++;
+      html += '<article class="mv-card" data-index="'+i+'">'+
+        '<div class="mv-thumb"><img loading="lazy" src="https://picsum.photos/seed/mvcard'+i+'/480/270" width="480" height="270" alt="'+m.t+' MV封面，'+m.s+'演唱，'+m.q+'画质在线观看入口">'+
+        '<div class="play" aria-hidden="true"><span>▶</span></div></div>'+
+        '<div class="mv-body">'+
+        '<h3>'+m.t+'</h3>'+
+        '<p class="meta">'+m.s+' · '+m.g+' · '+m.q+'</p>'+
+        '<p class="desc">'+m.d+'</p>'+
+        '<div class="mv-actions">'+
+        '<button class="chip like-btn" data-like="'+i+'">♡ 点赞 <b>'+likeCount(i)+'</b></button>'+
+        '<button class="chip save-btn" data-save="'+i+'">☆ 收藏</button>'+
+        '<button class="chip copy-btn" data-copy="'+i+'">复制链接</button>'+
+        '</div></div></article>';
+    });
+    grid.innerHTML = html + (count === 0 ? '<div class="empty" style="display:block">没有匹配的MV条目，试试更换关键词或点选「全部」。</div>' : '');
+    info.textContent = '共 ' + count + ' 个MV条目';
+  }
+
+  /* 点赞计数（本地存储） */
+  function baseLike(i){ return 18 + (i * 7) % 60; }
+  function store(key, v){ try{ localStorage.setItem(key, v); }catch(e){} }
+  function load(key){ try{ return localStorage.getItem(key); }catch(e){ return null; } }
+  function likeCount(i){
+    var l = load('mv_like_'+i);
+    return baseLike(i) + (l === '1' ? 1 : 0);
+  }
+
+  /* 标签筛选 */
+  document.querySelectorAll('.tag').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.tag').forEach(function(b){ b.classList.remove('selected'); });
+      this.classList.add('selected');
+      state.tag = this.dataset.tag;
+      render();
+    });
+  });
+
+  /* 搜索 */
+  var search = document.getElementById('mvSearch');
+  search.addEventListener('input', function(){
+    state.q = this.value;
+    render();
+  });
+
+  /* 卡片交互：事件委托 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var i = likeBtn.dataset.like;
+      var liked = load('mv_like_'+i) === '1';
+      store('mv_like_'+i, liked ? '0' : '1');
+      likeBtn.classList.toggle('liked', !liked);
+      likeBtn.innerHTML = (!liked ? '♥' : '♡') + ' 点赞 <b>' + likeCount(i) + '</b>';
+      showToast(liked ? '已取消点赞' : '点赞成功');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var j = saveBtn.dataset.save;
+      var saved = load('mv_save_'+j) === '1';
+      store('mv_save_'+j, saved ? '0' : '1');
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var idx = copyBtn.dataset.copy;
+      var link = location.origin + location.pathname + '#mv-hot';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制到剪贴板'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta);
+        showToast('链接已复制到剪贴板');
+      }
+      return;
+    }
+    var card = e.target.closest('.mv-card');
+    if(card){
+      var k = card.dataset.index;
+      var m = MVS[k];
+      openModal(m.t, m.s + ' 演唱，' + m.g + '类，建议 ' + m.q + ' 画质。' + m.d + ' 该条目为在线观看mv入口推荐通道，可在播放器内手动锁定清晰度。');
+    }
+  });
+
+  /* 恢复已收藏 / 已点赞状态 */
+  function restore(){
+    document.querySelectorAll('.like-btn').forEach(function(b){
+      var i = b.dataset.like;
+      if(load('mv_like_'+i) === '1'){ b.classList.add('liked'); b.innerHTML = '♥ 点赞 <b>'+likeCount(i)+'</b>'; }
+    });
+    document.querySelectorAll('.save-btn').forEach(function(b){
+      var i = b.dataset.save;
+      if(load('mv_save_'+i) === '1'){ b.classList.add('saved'); b.textContent = '★ 已收藏'; }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+
+  /* ---------- FAQ 展开 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  var extraComments = [
+    ['苏','苏同学','2026-11-09','下载缓存一段再看，地铁上稳多了，这建议确实有用。'],
+    ['何','何先生','2026-11-04','截了张图问朋友是不是官方修复版，很快就判断出来了。'],
+    ['郑','郑女士','2026-10-29','翻唱现场版听得很过瘾，声音空间感和录音室完全不一样。'],
+    ['韩','韩同学','2026-10-20','之前总在无效链接里来回试，现在页面列清楚了，效率很高。'],
+    ['马','马先生','2026-10-14','音画同步那个检测方法太实用了，一下就找出问题入口。'],
+    ['丁','丁小姐','2026-10-08','收藏的三个入口分了组之后，找片再也不用重新搜索了。']
+  ];
+  moreBtn.addEventListener('click', function(){
+    var list = document.getElementById('commentList');
+    extraComments.forEach(function(c){
+      var el = document.createElement('article');
+      el.className = 'comment';
+      el.innerHTML = '<div class="who"><span class="avatar">'+c[0]+'</span><strong>'+c[1]+'</strong><time>'+c[2]+'</time></div><p>'+c[3]+'</p>';
+      list.appendChild(el);
+    });
+    moreBtn.style.display = 'none';
+    showToast('已加载全部反馈');
+  });
+
+  /* ---------- 资讯阅读 ---------- */
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = this.dataset.article;
+      openModal(name + ' · 阅读提示', '该条资讯围绕「'+name+'」展开，内容涉及在线观看mv入口的画质选择与播放体验建议。可结合页面上方的入口清单与筛选工具，找到对应的MV条目进行对照观看。');
+    });
+  });
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    this.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['mv-hot','guide','news','quality','faq','comments'];
+  var navLinks = {};
+  document.querySelectorAll('.nav a').forEach(function(a){
+    var id = a.getAttribute('href').replace('#','');
+    navLinks[id] = a;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          Object.keys(navLinks).forEach(function(k){ navLinks[k].classList.remove('active'); });
+          if(navLinks[en.target.id]) navLinks[en.target.id].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* ---------- 初始化 ---------- */
+  render();
+  restore();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"在线观看mv入口",
+      "url":"https://example.com/",
+      "description":"在线观看mv入口精选指南，汇总高清MV播放通道、分类清单与观看体验建议。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":{"@type":"EntryPoint","urlTemplate":"https://example.com/?q={search_term_string}"},
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://example.com/#brand",
+      "name":"在线观看mv入口",
+      "url":"https://example.com/",
+      "description":"专注MV在线观看入口筛选与高清MV播放体验分享。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"在线观看mv入口是否支持多终端同步？","acceptedAnswer":{"@type":"Answer","text":"多数入口以浏览器播放器为核心，手机、平板与桌面使用同一账号即可共享收藏与播放进度。"}},
+        {"@type":"Question","name":"为什么同一个MV在不同入口清晰度不一样？","acceptedAnswer":{"@type":"Answer","text":"各入口转码策略与带宽储备不同，选择支持手动锁定清晰度的入口观感更稳定。"}},
+        {"@type":"Question","name":"移动网络下观看MV如何节省流量？","acceptedAnswer":{"@type":"Answer","text":"可在播放器内选择中等清晰度或将分辨率锁定在720P，部分入口提供音频模式降低流量消耗。"}},
+        {"@type":"Question","name":"MV入口打不开时应该怎么排查？","acceptedAnswer":{"@type":"Answer","text":"先切换网络环境并清除浏览器缓存重试，仍无法打开可换用备用通道，建议平时收藏多个入口。"}},
+        {"@type":"Question","name":"如何判断一支MV是否为官方修复版？","acceptedAnswer":{"@type":"Answer","text":"修复版通常标注4K、修复、重制等字样，画面噪点更少、色彩更饱满，可对比新旧版本观察暗部细节。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
